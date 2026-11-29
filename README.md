@@ -1,16 +1,130 @@
-## Hi there 👋
 
-<!--
-**T1UE/T1UE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ===================================================== -->
+<!--                    T1UE PROFILE                       -->
+<!-- ===================================================== -->
 
-Here are some ideas to get you started:
+<h1 align="center">t1ue</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="center">Developer & Builder</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Python+Developer;Automation+%26+Backend+Engineering;Building+Tools+That+Solve+Problems;Learning.+Building.+Improving." alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/t1ue">
+    <img src="https://img.shields.io/badge/GitHub-t1ue-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://linkedin.com/in/alphaxworks">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+---
+
+## `$ whoami`
+
+I'm a developer who enjoys building practical software, exploring how systems work, and turning ideas into functional projects.
+
+- Focused on Python development and automation.
+- Interested in backend engineering and API development.
+- Exploring networking, databases and software architecture.
+- Building projects to learn through practical experience.
+- Always experimenting with new technologies.
+
+**Current mindset:** Learn deeply. Build consistently. Improve continuously.
+
+---
+
+## `$ tech-stack`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,html,css,js,mongodb,git,github,vscode,linux&theme=dark" />
+</p>
+
+---
+
+## `$ featured-projects`
+
+<p align="center">
+  <a href="https://github.com/t1ue/REPLACE_WITH_REPO_1">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=t1ue&repo=REPLACE_WITH_REPO_1&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/t1ue/REPLACE_WITH_REPO_2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=t1ue&repo=REPLACE_WITH_REPO_2&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+<p align="center">
+  <i>More projects and experiments coming soon.</i>
+</p>
+
+---
+
+## `$ github-statistics`
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=t1ue&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=t1ue&layout=compact&hide_border=true&theme=tokyonight" />
+</p>
+
+---
+
+## `$ contribution-streak`
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=t1ue&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## `$ activity-graph`
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=t1ue&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+---
+
+## `$ github-trophies`
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=t1ue&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=10" width="100%" />
+</p>
+
+---
+
+## `$ contribution-snake`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/t1ue/t1ue/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/t1ue/t1ue/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/t1ue/t1ue/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+---
+
+## `$ connect`
+
+<p align="center">
+  <a href="https://github.com/t1ue">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/alphaxworks">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://fiverr.com/alphaxworks">
+    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=t1ue&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" />
+</p>
+
+<h3 align="center">
+  <code>Building the future, one commit at a time.</code>
+</h3>
+
