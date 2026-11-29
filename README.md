@@ -78,7 +78,11 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 ## `$ activity-graph`
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=t1ue&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=t1ue&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
 </p>
 
 ---
