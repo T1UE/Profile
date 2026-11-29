@@ -3,7 +3,7 @@
 <!--                    T1UE PROFILE                       -->
 <!-- ===================================================== -->
 
-<h1 align="center">t1ue</h1>
+<h1 align="center">T1UE</h1>
 
 <h3 align="center">Developer & Builder</h3>
 
