@@ -18,6 +18,10 @@
   <a href="https://linkedin.com/in/alphaxworks">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
+  <a href="https://youtube.com/@t1uex">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+     
+  
 </p>
 
 ---
