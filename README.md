@@ -79,7 +79,7 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=t1ue&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=t1ue&theme=tokyo-night"
     width="100%"
     alt="GitHub Activity Graph"
   />
