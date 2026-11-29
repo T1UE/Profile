@@ -51,16 +51,9 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 ## `$ featured-projects`
 
 <p align="center">
-  <a href="https://github.com/t1ue/REPLACE_WITH_REPO_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=t1ue&repo=REPLACE_WITH_REPO_1&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/t1ue/Yamraj">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=t1ue&repo=Yamraj&theme=tokyonight&hide_border=true" />
   </a>
-  <a href="https://github.com/t1ue/REPLACE_WITH_REPO_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=t1ue&repo=REPLACE_WITH_REPO_2&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
-<p align="center">
-  <i>More projects and experiments coming soon.</i>
 </p>
 
 ---
