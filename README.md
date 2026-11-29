@@ -3,7 +3,7 @@
 <!--                    T1UE PROFILE                       -->
 <!-- ===================================================== -->
 
-<h1 align="center">T1UE</h1>
+<h1 align="center">T1UE - Tier 1 User Experiences</h1>
 
 <h3 align="center">Developer & Builder</h3>
 
