@@ -61,8 +61,8 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 ## `$ github-statistics`
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=t1ue&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=t1ue&layout=compact&hide_border=true&theme=tokyonight" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=t1ue&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=t1ue&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
