@@ -90,7 +90,11 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 ## `$ github-trophies`
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=t1ue&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=10" width="100%" />
+  <img
+    src="https://trophy.ryglcloud.net/?username=t1ue&theme=tokyonight&no-frame=true&no-bg=true&column=6"
+    width="100%"
+    alt="GitHub Trophies"
+  />
 </p>
 
 ---
