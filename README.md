@@ -45,12 +45,18 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,html,css,js,mongodb,git,github,vscode,linux&theme=dark" />
 </p>
-
 ---
 
 ## `$ featured-projects`
 
-\<p align="center">   \<a href="[https://github.com/t1ue/Yamraj](https://github.com/t1ue/Yamraj)">     \<img src="[https://github-readme-stats.vercel.appn//api/pi?username=t1ue&repo=Yamraj&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.appn//api/pi?username=t1ue\&repo=Yamraj\&theme=tokyonight\&hide_border=true)" />   \</a>   \<a href="[https://github.com/t1ue/IG-UserName](https://github.com/t1ue/IG-UserName)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=t1ue&repo=IG-UserName&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=t1ue\&repo=IG-UserName\&theme=tokyonight\&hide_border=true)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/t1ue/Yamraj">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=t1ue&repo=Yamraj&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/T1UE/IG-UserName">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=T1UE&repo=IG-UserName&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
 
 ---
 
