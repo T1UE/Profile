@@ -50,13 +50,11 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 
 ## `$ featured-projects`
 
-<p align="center">
-  <a href="https://github.com/t1ue/Yamraj">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=t1ue&repo=Yamraj&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/t1ue/Yamraj](https://github.com/t1ue/Yamraj)">     \<img src="[https://github-readme-stats.vercel.appn//api/pi?username=t1ue&repo=Yamraj&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.appn//api/pi?username=t1ue\&repo=Yamraj\&theme=tokyonight\&hide_border=true)" />   \</a>   \<a href="[https://github.com/t1ue/IG-UserName](https://github.com/t1ue/IG-UserName)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=t1ue&repo=IG-UserName&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=t1ue\&repo=IG-UserName\&theme=tokyonight\&hide_border=true)" />   \</a> \</p>
 
 ---
+
+
 
 ## `$ github-statistics`
 
