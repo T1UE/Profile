@@ -51,12 +51,13 @@ I'm a developer who enjoys building practical software, exploring how systems wo
 
 <p align="center">
   <a href="https://github.com/t1ue/Yamraj">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=t1ue&repo=Yamraj&theme=tokyonight&hide_border=true" />
+    <img src="https://img.shields.io/badge/Yamraj-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://github.com/T1UE/IG-UserName">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=T1UE&repo=IG-UserName&theme=tokyonight&hide_border=true" />
+    <img src="https://img.shields.io/badge/IG--UserName-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
+
 
 ---
 
