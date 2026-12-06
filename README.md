@@ -57,7 +57,7 @@ I'm a developer who enjoys building practical software, exploring how systems wo
     <img src="https://img.shields.io/badge/IG--UserName-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://github.com/T1UE/KEYKEEP.git">
-    <img src="https://img.shields.io/badge/IG--UserName-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/KEYKEEP-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
